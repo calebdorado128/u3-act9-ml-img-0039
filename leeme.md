@@ -1,6 +1,9 @@
 ## Hecho por Caleb Dorado NC = 0039
 ### UIII Act 9 Aprendizaje semisupervisado y autosupervisado
 
+# Deteccion de fraude
+![alt text](image-4.png)
+
 # Dataframe (CSV)
 ![alt text](image.png)
 
